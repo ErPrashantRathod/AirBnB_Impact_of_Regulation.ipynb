@@ -9,7 +9,7 @@ Airbnb is an online marketplace that connects people who want to rent out their 
 <img src="https://github.com/ErPrashantRathod/AirBnB_Impact_of_Regulation.ipynb/blob/main/airbnb-case-study-blog.jpg" width=1000>
 
 ## Overview :
-This dataset contains Airbnb data for over 250,000 listings across 10 major cities worldwide. It includes detailed information about hosts, pricing, locations, room types, and over 5 million historical guest reviews. The dataset provides valuable insights for studying trends in the short-term rental market.
+This dataset contains Airbnb data for over 250,000 listings across 10 major cities worldwide. It includes detailed information about hosts, pricing, locations, room types, and over 5 million historical guest reviews. The dataset provides valuable insights for studying trends in the short-term rental market. 
 
 ## Dataset :
 The dataset includes the following files:
